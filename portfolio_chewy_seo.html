@@ -1,0 +1,1387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kiruthika Venkatesan — Product Manager, SEO &amp; Organic Growth</title>
+<meta name="description" content="Customer-obsessed Product Manager specializing in SEO, technical performance, and AI-driven workflow automation across eCommerce and consumer marketplaces." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,800;9..144,900&family=JetBrains+Mono:wght@300;400;500;600&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+  :root {
+    --bg: #fbfaf6;
+    --bg-deep: #f3efe5;
+    --ink: #1a1612;
+    --ink-soft: #4a4540;
+    --rule: rgba(26, 22, 18, 0.14);
+    --muted: rgba(26, 22, 18, 0.55);
+    --accent: #c14a1d;
+    --accent-soft: #e8b89a;
+    --link: #1558d6;
+    --link-visited: #6f3ea4;
+    --serif: 'Fraunces', 'Times New Roman', serif;
+    --sans: 'Geist', -apple-system, sans-serif;
+    --mono: 'JetBrains Mono', 'Courier New', monospace;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* Paper grain */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      repeating-linear-gradient(0deg, rgba(0,0,0,0.013) 0px, rgba(0,0,0,0.013) 1px, transparent 1px, transparent 3px);
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.6;
+  }
+
+  ::selection { background: var(--accent); color: var(--bg); }
+
+  /* === NAV === */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    padding: 18px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background: rgba(251, 250, 246, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .nav-mark {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 19px;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .nav-mark .square {
+    width: 14px; height: 14px;
+    background: var(--accent);
+    transform: rotate(45deg);
+    flex-shrink: 0;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    font-family: var(--mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-weight: 500;
+  }
+
+  .nav-links a {
+    color: var(--ink);
+    text-decoration: none;
+    position: relative;
+    padding-bottom: 4px;
+    transition: color 0.3s;
+  }
+
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--accent);
+    transition: width 0.3s ease;
+  }
+
+  .nav-links a:hover { color: var(--accent); }
+  .nav-links a:hover::after { width: 100%; }
+
+  /* === HERO === */
+  .hero {
+    min-height: 100vh;
+    padding: 130px 48px 60px;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 64px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-meta {
+    font-family: var(--mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--muted);
+    margin-bottom: 28px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .hero-meta .tick { color: var(--accent); }
+
+  .hero h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(48px, 7vw, 96px);
+    line-height: 0.96;
+    letter-spacing: -0.04em;
+    margin-bottom: 28px;
+    font-variation-settings: "opsz" 144;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--accent);
+  }
+
+  .hero h1 .underline-mark {
+    background: linear-gradient(180deg, transparent 72%, var(--accent-soft) 72%);
+    padding: 0 2px;
+  }
+
+  .hero-sub {
+    font-family: var(--serif);
+    font-size: 21px;
+    line-height: 1.5;
+    color: var(--ink-soft);
+    margin-bottom: 36px;
+    max-width: 520px;
+    font-weight: 300;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 26px;
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    text-decoration: none;
+    border: 1px solid var(--ink);
+    background: var(--ink);
+    color: var(--bg);
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .btn:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(193, 74, 29, 0.28);
+  }
+
+  .btn.outline {
+    background: transparent;
+    color: var(--ink);
+  }
+
+  .btn.outline:hover {
+    background: var(--ink);
+    color: var(--bg);
+  }
+
+  /* === SERP CARD (Hero side) === */
+  .serp-card {
+    border: 1px solid var(--rule);
+    background: var(--bg);
+    padding: 28px;
+    position: relative;
+    box-shadow:
+      0 1px 2px rgba(0,0,0,0.04),
+      0 18px 48px rgba(0,0,0,0.06);
+  }
+
+  .serp-card::before {
+    content: 'SERP RESULT · POSITION 1';
+    position: absolute;
+    top: -10px;
+    left: 24px;
+    background: var(--accent);
+    color: var(--bg);
+    font-family: var(--mono);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    padding: 4px 10px;
+  }
+
+  .serp-breadcrumb {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 8px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .serp-breadcrumb .arrow { color: var(--muted); font-size: 9px; }
+
+  .serp-title {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--link);
+    margin-bottom: 6px;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+  }
+
+  .serp-title:hover { text-decoration: underline; cursor: pointer; }
+
+  .serp-desc {
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    margin-bottom: 18px;
+  }
+
+  .serp-desc strong {
+    background: linear-gradient(180deg, transparent 60%, rgba(193, 74, 29, 0.18) 60%);
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--rule);
+    padding-top: 18px;
+    gap: 12px;
+  }
+
+  .stat {
+    text-align: left;
+  }
+
+  .stat-num {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1;
+    color: var(--ink);
+    display: block;
+    margin-bottom: 4px;
+    letter-spacing: -0.02em;
+  }
+
+  .stat-num em {
+    color: var(--accent);
+    font-style: normal;
+  }
+
+  .stat-label {
+    font-family: var(--mono);
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    line-height: 1.3;
+  }
+
+  /* === SECTIONS === */
+  section {
+    padding: 110px 48px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .section-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--muted);
+    margin-bottom: 16px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .section-label::before {
+    content: '';
+    width: 24px; height: 1px;
+    background: var(--accent);
+  }
+
+  .section-title {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(40px, 5vw, 64px);
+    line-height: 1;
+    letter-spacing: -0.03em;
+    margin-bottom: 14px;
+    font-variation-settings: "opsz" 144;
+  }
+
+  .section-title em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .section-deck {
+    font-family: var(--serif);
+    font-size: 19px;
+    line-height: 1.55;
+    max-width: 640px;
+    color: var(--ink-soft);
+    font-weight: 300;
+    margin-bottom: 56px;
+  }
+
+  /* === ABOUT === */
+  #about {
+    background: var(--bg-deep);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 72px;
+    align-items: start;
+  }
+
+  .about-prose {
+    font-family: var(--serif);
+    font-size: 21px;
+    line-height: 1.55;
+    font-weight: 300;
+    color: var(--ink);
+  }
+
+  .about-prose p { margin-bottom: 22px; }
+  .about-prose strong {
+    font-weight: 600;
+    background: linear-gradient(180deg, transparent 70%, rgba(193, 74, 29, 0.22) 70%);
+    padding: 0 1px;
+  }
+
+  .about-side {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .info-block {
+    border-left: 2px solid var(--accent);
+    padding: 4px 0 4px 20px;
+  }
+
+  .info-block .label {
+    font-family: var(--mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+
+  .info-block .value {
+    font-family: var(--serif);
+    font-size: 17px;
+    color: var(--ink);
+    font-weight: 400;
+    line-height: 1.55;
+  }
+
+  .info-block .value strong { color: var(--accent); font-weight: 600; }
+
+  /* === EXPERIENCE / TIMELINE === */
+  .role {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 56px;
+    padding: 44px 0;
+    border-top: 1px solid var(--rule);
+    position: relative;
+    transition: padding 0.4s ease;
+  }
+
+  .role:last-child { border-bottom: 1px solid var(--rule); }
+  .role:hover { padding-left: 12px; }
+  .role:hover .role-marker {
+    background: var(--accent);
+    transform: scale(1.4);
+  }
+
+  .role-marker {
+    position: absolute;
+    left: -6px;
+    top: 52px;
+    width: 12px; height: 12px;
+    background: var(--ink);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+  }
+
+  .role-meta { padding-left: 24px; }
+
+  .role-period {
+    font-family: var(--mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--ink);
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+
+  .role-org {
+    font-family: var(--serif);
+    font-size: 14px;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  .role-title {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 22px;
+    color: var(--ink);
+  }
+
+  .role-bullets {
+    list-style: none;
+    margin-bottom: 22px;
+  }
+
+  .role-bullets li {
+    font-family: var(--serif);
+    font-size: 17px;
+    line-height: 1.55;
+    margin-bottom: 13px;
+    padding-left: 22px;
+    position: relative;
+    color: var(--ink);
+    font-weight: 300;
+  }
+
+  .role-bullets li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  .role-bullets li strong {
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .role-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .tag {
+    font-family: var(--mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 5px 11px;
+    border: 1px solid var(--rule);
+    background: var(--bg);
+    color: var(--ink);
+    border-radius: 100px;
+  }
+
+  /* === INITIATIVES (Case-study like) === */
+  #initiatives {
+    background: var(--ink);
+    color: var(--bg);
+  }
+  #initiatives .section-label { color: rgba(251, 250, 246, 0.55); }
+  #initiatives .section-label::before { background: var(--accent); }
+  #initiatives .section-title { color: var(--bg); }
+  #initiatives .section-deck { color: rgba(251, 250, 246, 0.7); }
+
+  .initiatives-grid {
+    display: grid;
+    gap: 44px;
+  }
+
+  .initiative {
+    border: 1px solid rgba(251, 250, 246, 0.16);
+    padding: 44px;
+    background: linear-gradient(135deg, rgba(251,250,246,0.03), transparent);
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 44px;
+    align-items: start;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .initiative::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    transition: width 0.6s ease;
+  }
+
+  .initiative:hover { border-color: var(--accent); }
+  .initiative:hover::before { width: 100%; }
+
+  .init-num {
+    font-family: var(--serif);
+    font-size: 88px;
+    font-weight: 300;
+    line-height: 0.9;
+    color: var(--accent);
+    font-style: italic;
+    margin-bottom: 14px;
+    font-variation-settings: "opsz" 144;
+  }
+
+  .init-tag {
+    font-family: var(--mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: rgba(251, 250, 246, 0.55);
+    padding: 5px 11px;
+    border: 1px solid rgba(251, 250, 246, 0.18);
+    border-radius: 100px;
+    display: inline-block;
+  }
+
+  .init-title {
+    font-family: var(--serif);
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+    color: var(--bg);
+  }
+
+  .init-desc {
+    font-family: var(--serif);
+    font-size: 16px;
+    line-height: 1.6;
+    color: rgba(251, 250, 246, 0.78);
+    margin-bottom: 22px;
+    font-weight: 300;
+  }
+
+  .init-results {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: rgba(251, 250, 246, 0.16);
+    border: 1px solid rgba(251, 250, 246, 0.16);
+    margin-top: 18px;
+  }
+
+  .init-results .stat {
+    background: var(--ink);
+    padding: 14px;
+  }
+
+  .init-results .stat-num {
+    font-size: 22px;
+    color: var(--bg);
+    margin-bottom: 4px;
+  }
+
+  .init-results .stat-num em { color: var(--accent); font-style: normal; }
+
+  .init-results .stat-label {
+    font-size: 9px;
+    color: rgba(251, 250, 246, 0.55);
+  }
+
+  /* === SKILLS === */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+  }
+
+  .skill-cat {
+    background: var(--bg);
+    padding: 36px;
+    transition: background 0.3s ease;
+  }
+
+  .skill-cat:hover { background: var(--bg-deep); }
+
+  .skill-cat-title {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 4px;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+
+  .skill-cat-meta {
+    font-family: var(--mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--accent);
+    margin-bottom: 22px;
+  }
+
+  .skill-list { list-style: none; }
+
+  .skill-list li {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--ink);
+    padding: 6px 0;
+    border-bottom: 1px dotted var(--rule);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .skill-list li:last-child { border-bottom: none; }
+
+  .skill-list li::after {
+    content: '●';
+    color: var(--accent);
+    font-size: 8px;
+  }
+
+  /* === CREDENTIALS === */
+  #credentials {
+    background: var(--bg-deep);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .credentials-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 72px;
+  }
+
+  .edu-item {
+    padding: 28px 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .edu-item:last-child { border-bottom: 1px solid var(--rule); }
+
+  .edu-school {
+    font-family: var(--serif);
+    font-size: 24px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    margin-bottom: 5px;
+    color: var(--ink);
+  }
+
+  .edu-degree {
+    font-family: var(--serif);
+    font-size: 16px;
+    color: var(--muted);
+    font-style: italic;
+    margin-bottom: 11px;
+  }
+
+  .edu-meta {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--ink);
+  }
+
+  .edu-meta .gpa { color: var(--accent); font-weight: 500; }
+
+  .certs-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .cert {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 22px;
+    background: var(--bg);
+    border: 1px solid var(--rule);
+    transition: all 0.3s ease;
+  }
+
+  .cert:hover {
+    border-color: var(--accent);
+    transform: translateX(4px);
+  }
+
+  .cert-icon {
+    width: 30px; height: 30px;
+    background: var(--ink);
+    color: var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+
+  .cert-name { font-family: var(--serif); font-size: 15px; color: var(--ink); }
+
+  /* === CONTACT === */
+  #contact {
+    background: var(--ink);
+    color: var(--bg);
+    padding: 110px 48px 70px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #contact::before {
+    content: 'SEO · GROWTH · AI';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--serif);
+    font-size: clamp(140px, 22vw, 320px);
+    font-weight: 300;
+    letter-spacing: -0.05em;
+    color: rgba(251, 250, 246, 0.04);
+    pointer-events: none;
+    white-space: nowrap;
+    font-style: italic;
+    font-variation-settings: "opsz" 144;
+    z-index: 0;
+  }
+
+  #contact .container {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  #contact .section-label {
+    justify-content: center;
+    color: rgba(251, 250, 246, 0.55);
+  }
+  #contact .section-label::before { background: var(--accent); }
+
+  #contact h2 {
+    font-family: var(--serif);
+    font-size: clamp(52px, 8vw, 108px);
+    font-weight: 300;
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+    margin-bottom: 28px;
+    color: var(--bg);
+    font-variation-settings: "opsz" 144;
+  }
+
+  #contact h2 em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .contact-deck {
+    font-family: var(--serif);
+    font-size: 21px;
+    line-height: 1.5;
+    color: rgba(251, 250, 246, 0.75);
+    margin-bottom: 50px;
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: 300;
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-bottom: 56px;
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .contact-card {
+    border: 1px solid rgba(251, 250, 246, 0.18);
+    padding: 26px;
+    text-align: left;
+    text-decoration: none;
+    color: var(--bg);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .contact-card:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    transform: translateY(-4px);
+  }
+
+  .contact-card .label {
+    font-family: var(--mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: rgba(251, 250, 246, 0.55);
+    margin-bottom: 10px;
+  }
+
+  .contact-card .value {
+    font-family: var(--serif);
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--bg);
+    word-break: break-word;
+  }
+
+  .contact-card .arrow {
+    position: absolute;
+    top: 26px; right: 22px;
+    font-size: 14px;
+    transition: transform 0.3s ease;
+  }
+
+  .contact-card:hover .arrow { transform: translate(4px, -4px) rotate(-15deg); }
+
+  footer {
+    border-top: 1px solid rgba(251, 250, 246, 0.18);
+    padding-top: 28px;
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: rgba(251, 250, 246, 0.45);
+  }
+
+  /* === SCROLL ANIMATIONS === */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* === RESPONSIVE === */
+  @media (max-width: 1024px) {
+    .hero {
+      grid-template-columns: 1fr;
+      gap: 48px;
+      padding: 110px 28px 50px;
+    }
+    .initiative {
+      grid-template-columns: 1fr;
+      gap: 22px;
+      padding: 28px;
+    }
+    .about-grid, .credentials-grid {
+      grid-template-columns: 1fr;
+      gap: 44px;
+    }
+    .skills-grid { grid-template-columns: 1fr; }
+    .role { grid-template-columns: 1fr; gap: 14px; }
+    .role-marker { display: none; }
+    .init-results { grid-template-columns: repeat(2, 1fr); }
+    .contact-grid { grid-template-columns: 1fr; }
+    section { padding: 70px 28px; }
+    nav { padding: 14px 22px; }
+    .nav-links { display: none; }
+  }
+
+  @media (max-width: 600px) {
+    .stat-row { grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .hero h1 { font-size: 52px; }
+    .nav-mark { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-mark">
+    <span class="square"></span>
+    Kiruthika Venkatesan
+  </div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#initiatives">Initiatives</a>
+    <a href="#skills">Skills</a>
+    <a href="#credentials">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <div class="hero-meta">
+      <span class="tick">●</span>
+      <span>Product Manager · SEO &amp; Organic Growth</span>
+    </div>
+    <h1>Where <em>customer&nbsp;intent</em><br/>meets <span class="underline-mark">technical&nbsp;rigor</span>.</h1>
+    <p class="hero-sub">
+      Five years shipping SEO products at eCommerce scale — page experiences, structural SEO, AI workflow automation —
+      where one tag change can shift millions of organic sessions and one core update can disappear them.
+    </p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn">Let's talk →</a>
+      <a href="#initiatives" class="btn outline">See the work</a>
+    </div>
+  </div>
+
+  <div class="serp-card">
+    <div class="serp-breadcrumb">
+      <span>kiruthika.dev</span>
+      <span class="arrow">›</span>
+      <span>portfolio</span>
+      <span class="arrow">›</span>
+      <span>seo-pm</span>
+    </div>
+    <a class="serp-title">Kiruthika Venkatesan — Senior PM, SEO &amp; Growth</a>
+    <p class="serp-desc">
+      Customer-obsessed Product Manager with <strong>5+ years</strong> driving SEO across eCommerce and consumer marketplaces.
+      Expert in technical SEO (crawlability, indexation, Core Web Vitals), AI-driven workflow automation
+      (n8n, make.com, GPT-4/Claude APIs), and A/B-tested experimentation. <strong>Pet parent · Chewy customer.</strong>
+    </p>
+
+    <div class="stat-row">
+      <div class="stat">
+        <span class="stat-num"><em>+128</em>%</span>
+        <span class="stat-label">Organic<br/>traffic YoY</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num"><em>4.8</em>M</span>
+        <span class="stat-label">Indexed<br/>pages owned</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num"><em>60</em>+</span>
+        <span class="stat-label">A/B tests<br/>run</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num"><em>9.2</em>M</span>
+        <span class="stat-label">Sessions from<br/>programmatic</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-label"><span>01</span><span>About</span></div>
+  <h2 class="section-title">Why <em>SEO</em>.</h2>
+
+  <div class="about-grid" style="margin-top: 40px;">
+    <div class="about-prose">
+      <p>
+        SEO is the only growth channel where <strong>one ranking shift</strong> can mean millions
+        in revenue overnight — and where <strong>one careless deploy</strong> can erase a year of work
+        between a noindex tag and a Friday afternoon.
+      </p>
+      <p>
+        I've spent five years inside that tension — owning crawlability, indexation, structured data, and Core Web Vitals
+        across consumer marketplaces; partnering with engineers, designers, and SEO stakeholders to ship
+        <strong>page experiences and internal SEO tooling</strong> that scale; and translating customer search behavior
+        into actionable user stories backed by SQL, A/B testing, and AI-driven workflow automation.
+      </p>
+      <p>
+        I lead with <strong>data acumen and customer obsession</strong>. I write SQL when the dashboard
+        doesn't answer the question. I diagnose algorithm updates through log files. I build the team's
+        n8n workflows myself before asking engineering to scale them.
+      </p>
+    </div>
+
+    <div class="about-side">
+      <div class="info-block">
+        <div class="label">— Specialization</div>
+        <div class="value">Technical SEO · Programmatic SEO at Scale · AI-Driven Search Positioning · A/B Experimentation · Internal SEO Tooling</div>
+      </div>
+      <div class="info-block">
+        <div class="label">— Operating Mode</div>
+        <div class="value">Customer-obsessed discovery · Long-term roadmap ownership · Cross-functional alignment without formal authority · Compelling executive storytelling</div>
+      </div>
+      <div class="info-block">
+        <div class="label">— Tools of the Trade</div>
+        <div class="value">SQL · Tableau · Looker · BigQuery · GSC URL Inspection API · Ahrefs · Semrush · Screaming Frog · Botify · SearchPilot · n8n · make.com · GPT-4 / Claude APIs</div>
+      </div>
+      <div class="info-block">
+        <div class="label">— What I Optimize For</div>
+        <div class="value"><strong>Customer intent.</strong> Then crawlability, indexation, and trust — the things that compound.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-label"><span>02</span><span>Experience</span></div>
+  <h2 class="section-title">Five years, <em>three orgs</em>, one obsession.</h2>
+  <p class="section-deck">Each role deepened the same thread: turning technical SEO complexity into customer-facing growth at scale.</p>
+
+  <div class="timeline">
+
+    <article class="role">
+      <div class="role-marker"></div>
+      <div class="role-meta">
+        <div class="role-period">Jul 2021 — Aug 2024</div>
+        <div class="role-org">Cognizant — Top 5 US Retail eCommerce Client</div>
+      </div>
+      <div>
+        <h3 class="role-title">Senior PM — SEO &amp; Organic Growth</h3>
+        <ul class="role-bullets">
+          <li><strong>Led 5 full-stack engineers</strong> shipping page experiences, category and structural SEO tooling, and AI-driven automation across a major US retail eCommerce platform; owned long-term roadmap; <strong>organic traffic +128% YoY, double-digit revenue lift</strong>.</li>
+          <li><strong>Defined detailed product requirements</strong> for SEO features — translated GSC, Ahrefs, and Semrush signals into user stories and functional specs across crawlability, indexation, internal linking, structured data, and CWV (LCP 4.2s→1.8s, CLS 0.31→0.04, INP +38%).</li>
+          <li><strong>Built AI-driven SEO automation</strong> using n8n + make.com + GPT-4 / Claude APIs — meta-tag generation, internal-linking, content-gap analysis, programmatic SEO; A/B tested AI vs human; SEO ops manual effort ↓71%.</li>
+          <li><strong>Championed SEO within product</strong> — sitemap optimization, canonicalization, hreflang across 6 markets, faceted-nav crawl budget, JS rendering audits; soft-404s ↓71%, indexed pages 1.2M → 4.8M.</li>
+        </ul>
+        <div class="role-tags">
+          <span class="tag">Technical SEO</span>
+          <span class="tag">Programmatic SEO</span>
+          <span class="tag">n8n + make.com</span>
+          <span class="tag">5 Engineers Led</span>
+          <span class="tag">+128% Organic</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="role">
+      <div class="role-marker"></div>
+      <div class="role-meta">
+        <div class="role-period">May 2025 — Dec 2025</div>
+        <div class="role-org">FINRA</div>
+      </div>
+      <div>
+        <h3 class="role-title">Senior PM — SEO Tooling &amp; Technical Performance</h3>
+        <ul class="role-bullets">
+          <li><strong>Drove SEO strategy, vision, and execution</strong> for a regulated content platform — leveraged customer behavior insights and SEO best practices; conducted 40+ user research sessions; <strong>organic share-of-voice 62% → 89%, organic conversion +34%</strong>.</li>
+          <li><strong>Built crawl-monitoring dashboards</strong> (Screaming Frog API + Python), automated indexation diagnostics, AI-driven content classification (93% accuracy), and self-serve keyword-cannibalization detection; SEO incident triage 3.2 weeks → 4 days.</li>
+          <li><strong>Established weekly SEO scorecard</strong> reviewed by 12 stakeholders covering organic sessions, indexation, CWV, and rank distribution; drove transparency and alignment across SEO, engineering, and analytics.</li>
+        </ul>
+        <div class="role-tags">
+          <span class="tag">SEO Tooling</span>
+          <span class="tag">AI Content Classification</span>
+          <span class="tag">+34% Conversion</span>
+          <span class="tag">Self-Serve Tooling</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="role">
+      <div class="role-marker"></div>
+      <div class="role-meta">
+        <div class="role-period">Jun 2020 — Jul 2021</div>
+        <div class="role-org">Cognizant Technology Solutions</div>
+      </div>
+      <div>
+        <h3 class="role-title">PM — SEO Analytics &amp; Experimentation</h3>
+        <ul class="role-bullets">
+          <li><strong>Built analytics dashboards</strong> in SQL, Tableau, and Looker Studio tracking organic sessions, rankings, CTR, conversion, and indexation health; identified 3 technical SEO issues causing 61% of crawl errors, fixed in one sprint.</li>
+          <li><strong>Led A/B experiments</strong> using SearchPilot to validate hypotheses; 20+ user research sessions on search behavior; lifted organic conversion 54% → 78%.</li>
+          <li>Mapped the user journey from organic landing to conversion — found 41% abandoned at snippet expectation mismatch; redesigned title-tag and meta-description templates with structured data; <strong>CTR +14%</strong>.</li>
+        </ul>
+        <div class="role-tags">
+          <span class="tag">SQL · Tableau · Looker</span>
+          <span class="tag">SearchPilot</span>
+          <span class="tag">Snippet Optimization</span>
+          <span class="tag">Agile</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- NOTABLE INITIATIVES -->
+<section id="initiatives">
+  <div class="section-label"><span>03</span><span>Notable SEO Initiatives</span></div>
+  <h2 class="section-title">The <em>receipts</em>.</h2>
+  <p class="section-deck">Selected SEO programs where strategy met shipped product — measured by what the algorithm actually rewards.</p>
+
+  <div class="initiatives-grid">
+
+    <article class="initiative">
+      <div>
+        <div class="init-num">01</div>
+        <span class="init-tag">AI Search Era</span>
+      </div>
+      <div>
+        <h3 class="init-title">Generative AI Search Positioning — SGE, AI Overviews &amp; Perplexity</h3>
+        <p class="init-desc">
+          Architected E-E-A-T and YMYL-aligned content strategy positioning the platform for AI-Overview citation —
+          added expert author bios, schema markup for medical/financial content, and citation-worthy data tables.
+          Built a citation-tracking dashboard pulling AI-Overview footprint across high-volume informational queries.
+        </p>
+        <div class="init-results">
+          <div class="stat"><span class="stat-num"><em>4×</em></span><span class="stat-label">AI-Overview<br/>citation lift</span></div>
+          <div class="stat"><span class="stat-num"><em>+23</em>%</span><span class="stat-label">YMYL traffic</span></div>
+          <div class="stat"><span class="stat-num"><em>89</em>%</span><span class="stat-label">E-E-A-T<br/>compliance</span></div>
+          <div class="stat"><span class="stat-num"><em>120</em>+</span><span class="stat-label">Pages with<br/>schema added</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="initiative">
+      <div>
+        <div class="init-num">02</div>
+        <span class="init-tag">Programmatic at Scale</span>
+      </div>
+      <div>
+        <h3 class="init-title">Pillar-Cluster Content Architecture — Programmatic SEO at Scale</h3>
+        <p class="init-desc">
+          Designed pillar-cluster topic architecture spanning 3,400+ programmatically generated category and long-tail
+          content pages — built internal-linking model, query-pattern coverage maps, and supply-side aggregation
+          framework; partnered with content team on E-E-A-T quality bar; new programmatic surface drove
+          <strong style="color: var(--accent); font-weight: 500;">+9.2M annual organic sessions</strong>.
+        </p>
+        <div class="init-results">
+          <div class="stat"><span class="stat-num"><em>3.4</em>K</span><span class="stat-label">Pages<br/>shipped</span></div>
+          <div class="stat"><span class="stat-num"><em>9.2</em>M</span><span class="stat-label">Annual<br/>sessions</span></div>
+          <div class="stat"><span class="stat-num"><em>$2.8</em>M</span><span class="stat-label">Attributable<br/>revenue</span></div>
+          <div class="stat"><span class="stat-num"><em>71</em>%</span><span class="stat-label">Top-10<br/>rank rate</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="initiative">
+      <div>
+        <div class="init-num">03</div>
+        <span class="init-tag">Algorithm Resilience</span>
+      </div>
+      <div>
+        <h3 class="init-title">March 2024 Helpful Content Update Recovery</h3>
+        <p class="init-desc">
+          Diagnosed 32% organic decline post-March 2024 core update via log-file analysis (Botify), GSC URL Inspection API,
+          and content quality audit; identified thin programmatic pages and AI-generated depth issues; coordinated
+          6-week content quality program. Recovered to baseline in 9 weeks and <strong style="color: var(--accent); font-weight: 500;">surpassed pre-update by 18%</strong>.
+        </p>
+        <div class="init-results">
+          <div class="stat"><span class="stat-num"><em>−32→+18</em>%</span><span class="stat-label">Recovery<br/>delta</span></div>
+          <div class="stat"><span class="stat-num"><em>9</em> wks</span><span class="stat-label">To<br/>baseline</span></div>
+          <div class="stat"><span class="stat-num"><em>6</em> wks</span><span class="stat-label">Quality<br/>program</span></div>
+          <div class="stat"><span class="stat-num"><em>240</em>+</span><span class="stat-label">Pages<br/>refreshed</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="initiative">
+      <div>
+        <div class="init-num">04</div>
+        <span class="init-tag">Internal SEO Tooling</span>
+      </div>
+      <div>
+        <h3 class="init-title">Self-Serve Stakeholder Dashboard — Internal SEO Tooling Platform</h3>
+        <p class="init-desc">
+          Built a self-serve dashboard giving 30+ stakeholders real-time visibility into rank, traffic, indexation,
+          and content health — replaced 6 manual reports and saved ~30 hours/week of analyst time. Integrated GSC API,
+          GA4 BigQuery export, Ahrefs, and internal CMS data.
+        </p>
+        <div class="init-results">
+          <div class="stat"><span class="stat-num"><em>30</em>+</span><span class="stat-label">Stakeholders<br/>onboard</span></div>
+          <div class="stat"><span class="stat-num"><em>30</em> hr</span><span class="stat-label">Saved<br/>per week</span></div>
+          <div class="stat"><span class="stat-num"><em>6→0</em></span><span class="stat-label">Manual<br/>reports</span></div>
+          <div class="stat"><span class="stat-num"><em>4</em></span><span class="stat-label">Sources<br/>integrated</span></div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-label"><span>04</span><span>Skills</span></div>
+  <h2 class="section-title">Operating <em>system</em>.</h2>
+  <p class="section-deck">The capability stack — from technical SEO depth to AI workflow automation to data fluency.</p>
+
+  <div class="skills-grid">
+
+    <div class="skill-cat">
+      <div class="skill-cat-title">Technical SEO</div>
+      <div class="skill-cat-meta">— Domain depth</div>
+      <ul class="skill-list">
+        <li>Crawlability &amp; Indexation</li>
+        <li>Schema.org / JSON-LD</li>
+        <li>Core Web Vitals (LCP/CLS/INP)</li>
+        <li>JavaScript SEO &amp; SSR</li>
+        <li>Faceted Nav &amp; Crawl Budget</li>
+        <li>Hreflang &amp; i18n</li>
+        <li>E-E-A-T &amp; YMYL</li>
+      </ul>
+    </div>
+
+    <div class="skill-cat">
+      <div class="skill-cat-title">AI &amp; Automation</div>
+      <div class="skill-cat-meta">— Modern stack</div>
+      <ul class="skill-list">
+        <li>n8n · make.com · Zapier</li>
+        <li>GPT-4 · Claude · Gemini APIs</li>
+        <li>LangChain · RAG</li>
+        <li>Prompt Engineering</li>
+        <li>AI-Overview / SGE Positioning</li>
+        <li>Programmatic Content</li>
+        <li>AI-Driven A/B Testing</li>
+      </ul>
+    </div>
+
+    <div class="skill-cat">
+      <div class="skill-cat-title">Data &amp; Tools</div>
+      <div class="skill-cat-meta">— Fluency</div>
+      <ul class="skill-list">
+        <li>SQL · Tableau · Looker</li>
+        <li>BigQuery · GA4 Export</li>
+        <li>GSC URL Inspection API</li>
+        <li>Ahrefs · Semrush</li>
+        <li>Screaming Frog · Botify</li>
+        <li>SearchPilot · SplitSignal</li>
+        <li>Python · Optimizely</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section id="credentials">
+  <div class="section-label"><span>05</span><span>Education</span></div>
+  <h2 class="section-title">Where I <em>studied</em>.</h2>
+
+  <div style="margin-top: 40px; max-width: 720px;">
+    <div class="edu-item">
+      <div class="edu-school">University of Denver</div>
+      <div class="edu-degree">M.S. Information Technology</div>
+      <div class="edu-meta">
+        <span>Aug 2024 — May 2026</span>
+        <span class="gpa">CGPA 3.97 / 4.0</span>
+      </div>
+    </div>
+    <div class="edu-item">
+      <div class="edu-school">Anna University</div>
+      <div class="edu-degree">B.E. Computer Science</div>
+      <div class="edu-meta">
+        <span>Aug 2017 — May 2021</span>
+        <span class="gpa">CGPA 3.8 / 4.0</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-label"><span>06</span><span>Contact</span></div>
+    <h2>Let's build the <em>next ranking</em>.</h2>
+    <p class="contact-deck">
+      Open to senior PM and lead PM roles in SEO, growth, and consumer eCommerce. Tampa, FL — open to relocate
+      to Seattle, Boston, or hybrid. Pet parent. Chewy customer.
+    </p>
+
+    <div class="contact-grid">
+      <a class="contact-card" href="mailto:kiruthikavenkat2704@gmail.com">
+        <span class="arrow">↗</span>
+        <div class="label">— Email</div>
+        <div class="value">kiruthikavenkat2704<br/>@gmail.com</div>
+      </a>
+      <a class="contact-card" href="tel:+17208135590">
+        <span class="arrow">↗</span>
+        <div class="label">— Phone</div>
+        <div class="value">+1 (720) 813-5590</div>
+      </a>
+    </div>
+
+    <footer>
+      <span>© 2026 Kiruthika Venkatesan</span>
+      <span>Built with intent · Indexed for humans</span>
+    </footer>
+  </div>
+</section>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('section, .role, .initiative, .skill-cat, .edu-item, .cert, .contact-card').forEach(el => {
+    el.classList.add('reveal');
+    observer.observe(el);
+  });
+
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const sections = document.querySelectorAll('section[id]');
+  window.addEventListener('scroll', () => {
+    const scrollY = window.scrollY + 110;
+    sections.forEach(sec => {
+      if (scrollY >= sec.offsetTop && scrollY < sec.offsetTop + sec.offsetHeight) {
+        navLinks.forEach(l => l.style.color = '');
+        const active = document.querySelector(`.nav-links a[href="#${sec.id}"]`);
+        if (active) active.style.color = 'var(--accent)';
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
